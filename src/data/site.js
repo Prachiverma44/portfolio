@@ -136,6 +136,6 @@ export const CONTACT = {
   links: [
     { label: 'GitHub', href: 'https://github.com/Prachiverma44' },
     { label: 'LinkedIn', href: 'https://linkedin.com/in/prachi-verma-sde' },
-    { label: 'Instagram', href: 'https://instagram.com/engineer_prachi_verma' },
+    { label: 'Instagram', href: 'https://instagram.com/skillup_engineers' },
   ],
 }
