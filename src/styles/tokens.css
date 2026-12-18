@@ -1,0 +1,15 @@
+/* Design tokens: single source of truth for colours, fonts, spacing. */
+:root {
+  --color-bg: #060a14;
+  --color-ink: #eef2ff;
+  --color-muted: #9aa7c7;
+  --color-accent: #5b8cff;
+  --color-line: #1c2745;
+  --color-surface: #0e1428;
+
+  --font-serif: 'Fraunces', Georgia, serif;
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --safe-top: env(safe-area-inset-top, 0px);
+}
