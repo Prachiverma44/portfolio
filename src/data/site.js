@@ -55,3 +55,87 @@ export const ABOUT = {
   body: 'I enjoy the whole stack: clean interfaces in React, solid APIs in Node, and GenAI features that make sense. I also teach DSA and System Design on Instagram and YouTube.',
   timeline: ['B.Tech CSE · RKGIT, Ghaziabad', 'Graduating 2027'],
 }
+
+
+export const STACK = {
+  eyebrow: '— Stack',
+  before: 'The stack, ',
+  accent: 'in my hands',
+  after: '.',
+  // tone: navy | blue | light      size: xl | lg | md | sm
+  items: [
+    { label: 'React', tone: 'navy', size: 'xl' },
+    { label: 'Node.js', tone: 'blue', size: 'md' },
+    { label: 'Express', tone: 'light', size: 'md' },
+    { label: 'C++', tone: 'light', size: 'sm' },
+    { label: 'MongoDB', tone: 'navy', size: 'lg' },
+    { label: 'Docker', tone: 'blue', size: 'sm' },
+    { label: 'JavaScript', tone: 'light', size: 'xl' },
+    { label: 'Gemini API', tone: 'navy', size: 'md' },
+    { label: 'Pinecone', tone: 'blue', size: 'lg' },
+    { label: 'Git', tone: 'light', size: 'sm' },
+  ],
+}
+
+export const PROJECTS_SECTION = { eyebrow: '— Selected projects' }
+
+export const PROJECTS = [
+  {
+    id: 'rag',
+    category: '01 · GenAI',
+    titleBefore: 'PDF ',
+    accent: 'RAG',
+    titleAfter: ' Pipeline',
+    description:
+      'Upload a PDF and ask questions in plain language. Answers are retrieved from embeddings in Pinecone and written by Gemini.',
+    tags: ['Node.js', 'Gemini API', 'Pinecone', 'Vercel'],
+    mock: {
+      type: 'chat',
+      messages: [
+        { role: 'q', text: 'What are the key deadlines in this document?' },
+        { role: 'a', text: 'Based on page 4, the submission closes on the 24th, with reviews starting the week after.' },
+        { role: 'q', text: 'Summarise section 2.' },
+      ],
+    },
+  },
+  {
+    id: 'dsa-tutor',
+    category: '02 · GenAI',
+    titleBefore: 'DSA ',
+    accent: 'Tutor',
+    titleAfter: '',
+    description: 'An AI-powered learning platform for DSA, built with HTML, CSS, JavaScript and the Gemini API.',
+    tags: ['HTML5', 'CSS3', 'JavaScript', 'Gemini API'],
+    mock: {
+      type: 'chat',
+      messages: [
+        { role: 'q', text: 'Explain binary search with an example.' },
+        { role: 'a', text: 'Each step halves the sorted range, so it takes O(log n). Look for 7 in [1, 3, 5, 7, 9]: check the middle, then discard half.' },
+        { role: 'q', text: 'Now the edge cases.' },
+      ],
+    },
+  },
+  {
+    id: 'rate-limiter',
+    category: '03 · Systems + ML',
+    titleBefore: 'Adaptive Rate ',
+    accent: 'Limiter',
+    titleAfter: '',
+    description: 'An AI-driven API rate limiter that adjusts limits to traffic patterns. Built as a team of three.',
+    tags: ['Spring Boot', 'Redis', 'Python ML'],
+    mock: { type: 'bars', values: [40, 62, 48, 80, 66, 92, 74, 58] },
+  },
+]
+
+export const CONTACT = {
+  before: 'Have an idea?',
+  lineTwoBefore: "Let's build it ",
+  accent: 'calmly.',
+  cta: 'Say hello',
+  email: 'prachiverma0044@gmail.com',
+  links: [
+    { label: 'GitHub', href: 'https://github.com/Prachiverma44' },
+    { label: 'LinkedIn', href: 'https://linkedin.com/in/prachi-verma-sde' },
+    { label: 'Instagram', href: 'https://instagram.com/engineer_prachi_verma' },
+  ],
+}
