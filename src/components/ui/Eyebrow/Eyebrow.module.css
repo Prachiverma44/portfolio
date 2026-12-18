@@ -1,0 +1,8 @@
+.eyebrow {
+  margin-bottom: var(--eyebrow-gap, 22px);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--eyebrow-color, var(--color-accent));
+}
